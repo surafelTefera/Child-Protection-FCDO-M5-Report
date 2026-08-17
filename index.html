@@ -1675,18 +1675,37 @@ const CP_SH=["Violence CaseMgmt","UASC Identified","UASC Alt Care","MHPSS Suppor
 const TARGETS={"MSD|UASC Identified and Registered": 454, "MSD|Social Service Workforce Deployed in Target Areas": 55, "MSD|CP & Non-CP Actors Trained on Emergency Preparedness": 102, "MSD|Actors Trained on Child Protection Prevention Response & Referral": 99, "MSD|People Reached with Explosive Risk Education (EORE)": 2518, "MSD|Community-Based MHPSS Support for Children & Caregivers": 3333, "MSD|Women & Girls Accessing Safe Spaces": 723, "MSD|Women & Girls Receiving Cash Assistance (GBV Survivors)": 583, "MSD|Women & Girls Receiving Dignity Kits": 170, "MSD|GBV Survivors Reached with Support Services": 583, "MSD|Adolescent Girls & Women Receiving Life Skills & SRH Education": 2423, "MSD|Service Providers Trained on GBV Risk Mitigation & Safe Referrals": 240, "MSD|Trained Providers Demonstrating Competency in GBV Care": 140, "MSD|People Reached with GBV Risk Mitigation in Schools": 850, "MSD|Community Members Engaged in GBV Awareness & Dialogue Sessions": 11126, "MSD|Children Reached with Violence Case Management Services": 2296, "ADA|UASC Identified and Registered": 295, "ADA|Social Service Workforce Deployed in Target Areas": 40, "ADA|Actors Trained on Child Protection Prevention Response & Referral": 216, "ADA|People Reached with Explosive Risk Education (EORE)": 2233, "ADA|Community-Based MHPSS Support for Children & Caregivers": 2029, "ADA|Children Reached with Violence Case Management Services": 1044, "AWA|Staff Trained on GBV Case Management & Emergency Response": 16, "AWA|Women & Girls Receiving Cash Assistance (GBV Survivors)": 517, "AWA|Women & Girls Receiving Dignity Kits": 700, "AWA|GBV Survivors Reached with Support Services": 517, "AWA|Adolescent Girls & Women Receiving Life Skills & SRH Education": 1000, "AWA|Trained Providers Demonstrating Competency in GBV Care": 206, "AWA|Community Members Engaged in GBV Awareness & Dialogue Sessions": 8600, "ANPPCAN|GBV risk assessments conducted to support early warning systems.": 1};
 const GBV_SET=new Set(GBV_INDS);
 const NPU=[
-  {mo:"May",ip:"ANPPCAN",zone:"Central Gondar",woreda:"Gonder Zuria",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessment",amt:1},
-  {mo:"July",ip:"AWA",zone:"North Gondar",woreda:"Dabat",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessment",amt:1},
-  {mo:"July",ip:"AWA",zone:"North Gondar",woreda:"Debark",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessment",amt:1},
+  {mo:"May",ip:"ANPPCAN",zone:"Central Gondar",woreda:"Gonder Zuria",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessments",amt:1},
+  {mo:"July",ip:"AWA",zone:"North Gondar",woreda:"Dabat",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessments",amt:1},
+  {mo:"July",ip:"AWA",zone:"North Gondar",woreda:"Debark",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessments",amt:1},
   {mo:"February",ip:"AWA",zone:"East Gojam",woreda:"Dejen town",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:5},
   {mo:"July",ip:"AWA",zone:"North Gondar",woreda:"Dabat",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:3},
   {mo:"July",ip:"AWA",zone:"North Gondar",woreda:"Debark",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:3},
   {mo:"February",ip:"AWA",zone:"West Gojam",woreda:"Sekela",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:1},
-  {mo:"February",ip:"AWA",zone:"West Gojam",woreda:"Wemberma",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:6}
+  {mo:"February",ip:"AWA",zone:"West Gojam",woreda:"Wemberma",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:6},
+  {mo:"July",ip:"MSD",zone:"Central Gondar",woreda:"Wegera",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessments",amt:1},
+  {mo:"July",ip:"MSD",zone:"South Gondar",woreda:"Lay Gayint",ind:"# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system",unit:"assessments",amt:1},
+  {mo:"May",ip:"MSD",zone:"Awi",woreda:"Chagni town",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"May",ip:"MSD",zone:"Awi",woreda:"Guagusa Shikudad",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"May",ip:"MSD",zone:"Awi",woreda:"Zigem",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"July",ip:"MSD",zone:"Central Gondar",woreda:"Wegera",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"May",ip:"MSD",zone:"North Gojam",woreda:"Bahirdar Zuria",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"May",ip:"MSD",zone:"North Gojam",woreda:"Mecha",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"May",ip:"MSD",zone:"North Gojam",woreda:"Merawi town",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"July",ip:"MSD",zone:"South Gondar",woreda:"Lay Gayint",ind:"# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services",unit:"safety audits",amt:1},
+  {mo:"July",ip:"MSD",zone:"Central Gondar",woreda:"Wegera",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:2},
+  {mo:"July",ip:"MSD",zone:"South Gondar",woreda:"Lay Gayint",ind:"# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)",unit:"site",amt:2},
+  {mo:"July",ip:"MSD",zone:"Central Gondar",woreda:"Wegera",ind:"# of service providers with improved capacity to provide ethical and survivors-centred services to women, girls, and boy survivors of GBV",unit:"# of Service Providers",amt:2},
+  {mo:"July",ip:"MSD",zone:"South Gondar",woreda:"Lay Gayint",ind:"# of service providers with improved capacity to provide ethical and survivors-centred services to women, girls, and boy survivors of GBV",unit:"# of Service Providers",amt:2},
+  {mo:"July",ip:"MSD",zone:"Central Gondar",woreda:"Wegera",ind:"# of woredas in crisis and post crisis where protection system has been preserved/ strengthened (referrals, mobile, trainings)",unit:"# of Woredas",amt:1},
+  {mo:"July",ip:"MSD",zone:"South Gondar",woreda:"Lay Gayint",ind:"# of woredas in crisis and post crisis where protection system has been preserved/ strengthened (referrals, mobile, trainings)",unit:"# of Woredas",amt:1}
 ];
 const NPU_SH={
   "# of GBV risk assessments conducted in project woredas with the participation of women, girls, and boys to development of and implementation early warning system":"GBV Risk Assessments Conducted",
-  "# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)":"Service Delivery Points Supported"
+  "# of service delivery points (static and mobile) supported with technical capacity and/or supplies to provide life-saving services to survivors (Health facilities, OSC, mobile teams, etc)":"Service Delivery Points Supported",
+  "# of safety audits conducted in WASH, health and nutrition delivery centers and findings inform adjustment of interventions to protect women and girls to access and use services":"Safety Audits Conducted (WASH/Health/Nutrition)",
+  "# of service providers with improved capacity to provide ethical and survivors-centred services to women, girls, and boy survivors of GBV":"Service Providers with Improved Capacity",
+  "# of woredas in crisis and post crisis where protection system has been preserved/ strengthened (referrals, mobile, trainings)":"Woredas with Preserved/Strengthened Protection System"
 };
 
 function mk(id,type,data,opts){if(CH[id])CH[id].destroy();CH[id]=new Chart(document.getElementById(id),{type,data,options:opts});}
@@ -2002,9 +2021,18 @@ function render(){
     npuSum[k].total+=x.amt;
   });
   const npuSumRows=Object.values(npuSum).sort((a,b)=>a.ip.localeCompare(b.ip)||b.total-a.total);
-  document.getElementById("npuSumBody").innerHTML=npuSumRows.length?npuSumRows.map(r=>
-    `<tr><td class="dm">${r.ip}</td><td style="font-size:11px">${r.ind}</td><td class="dm">${r.unit}</td><td class="nr" style="font-weight:700;color:#6A1E74">${r.total.toLocaleString()}</td></tr>`
-  ).join(""):`<tr><td colspan="4" style="text-align:center;color:#94B5CC;padding:14px">No records for current filters</td></tr>`;
+  const NPU_PCOL={MSD:"#0058AB",ADA:"#00833D",AWA:"#6A1E74",ANPPCAN:"#C04E0E"};
+  const NPU_ICON={"assessment":"&#128203;","assessments":"&#128203;","site":"&#127973;","safety audits":"&#128737;","# of Service Providers":"&#129489;&#8205;&#9877;&#65039;","# of Woredas":"&#128506;&#65039;"};
+  document.getElementById("npuSumBody").innerHTML=npuSumRows.length?npuSumRows.map((r,i)=>{
+    const pc=NPU_PCOL[r.ip]||"#3D6080";
+    const icon=NPU_ICON[r.unit]||"&#128202;";
+    return`<tr style="border-left:3px solid ${pc}">
+      <td style="padding:10px 8px"><span style="display:inline-block;padding:3px 10px;border-radius:11px;font-size:10px;font-weight:700;letter-spacing:.02em;background:${pc}1A;color:${pc}">${r.ip}</span></td>
+      <td style="font-size:11.5px;font-weight:600;color:#0F2A45;padding:10px 8px">${icon}&nbsp; ${r.ind}</td>
+      <td style="font-size:10.5px;color:#6A8DA8;padding:10px 8px;text-transform:capitalize">${r.unit}</td>
+      <td class="nr" style="padding:10px 12px 10px 8px"><span style="display:inline-block;min-width:34px;text-align:center;padding:4px 12px;border-radius:14px;font-weight:800;font-size:12px;background:#6A1E7415;color:#6A1E74">${r.total.toLocaleString()}</span></td>
+    </tr>`;
+  }).join(""):`<tr><td colspan="4" style="text-align:center;color:#94B5CC;padding:14px">No records for current filters</td></tr>`;
 }
 
 ["fMonth","fIP","fProg","fZone","fType","fBen"].forEach(id=>
